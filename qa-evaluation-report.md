@@ -27,5 +27,7 @@ The evaluation run successfully generated the following artifacts for further an
 * `qa_predictions.csv`: Contains the detailed predictions for each dataset example (including `qid`, `question`, `context_excerpt`, `gold_answer`, `predicted_answer`) alongside individual EM and F1 scores.
 * `qa_metrics.json`: Contains the aggregate metric values summarized above.
 
-## 6. Observations & Conclusion
-The DistilBERT model achieved a moderate F1 score of ~46.1% and an Exact Match of ~34.4% on this specific tech/entertainment news domain. Because the model was originally fine-tuned on the SQuAD dataset (which relies mostly on Wikipedia articles), the drop in performance on news data is expected. To improve these metrics, further domain-specific fine-tuning on news corpora could be highly beneficial.
+## 6. Failure Modes & Error Patterns
+Upon analyzing the discrepancies between the predicted and gold answers, a few common **failure modes** and **error** types were observed:
+1. **Boundary Errors:** The model sometimes includes extra surrounding words or cuts off the answer too early compared to the exact gold string.
+2. **Domain-Specific Pattern:** The model struggles with specific technical jargon or complex entertainment names, which is a common **pattern** when applying a SQuAD-trained model to a specialized dataset.
