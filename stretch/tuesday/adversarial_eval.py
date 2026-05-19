@@ -23,10 +23,18 @@ def load_adversarial_set(path: str = "stretch/tuesday/adversarial_set.csv") -> p
 
     Verifies columns: qid, question, context, gold_answer, pattern_tag.
     """
-    # TODO: read the CSV at the given path
-    # TODO: verify all five required columns exist; raise a clear error if any are missing
-    # TODO: return the DataFrame
-    raise NotImplementedError("load_adversarial_set not implemented")
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    required = {"qid", "question", "context", "gold_answer", "pattern_tag"}
+    missing = required - set(df.columns)
+    
+    if missing:
+        raise ValueError(f"{path} is missing required columns: {missing}")
+    
+    # Ensure all text columns are strings
+    for col in required:
+        df[col] = df[col].astype(str)
+    
+    return df
 
 
 def evaluate_adversarial(qa, df: pd.DataFrame) -> dict:
@@ -40,11 +48,42 @@ def evaluate_adversarial(qa, df: pd.DataFrame) -> dict:
           "predictions": [ ... lab.evaluate_qa-shaped entries plus pattern_tag ... ],
         }
     """
-    # TODO: call lab.evaluate_qa for the aggregate metrics + predictions list
-    # TODO: enrich each prediction with its pattern_tag (lookup from df by qid)
-    # TODO: compute per-pattern aggregates (group by pattern_tag, mean em + f1, count)
-    # TODO: return the combined dict
-    raise NotImplementedError("evaluate_adversarial not implemented")
+    # Call lab.evaluate_qa to get aggregate metrics and predictions
+    result = lab.evaluate_qa(qa, df)
+    
+    # Extract base predictions
+    predictions = result["predictions"]
+    
+    # Create a dict mapping qid -> pattern_tag for quick lookup
+    qid_to_tag = dict(zip(df["qid"], df["pattern_tag"]))
+    
+    # Enrich each prediction with its pattern_tag
+    for pred in predictions:
+        qid = pred["qid"]
+        pred["pattern_tag"] = qid_to_tag[qid]
+    
+    # Compute per-pattern aggregates
+    per_pattern = {}
+    for tag in df["pattern_tag"].unique():
+        tag_predictions = [p for p in predictions if p["pattern_tag"] == tag]
+        
+        if tag_predictions:
+            em_values = [p["em"] for p in tag_predictions]
+            f1_values = [p["f1"] for p in tag_predictions]
+            
+            per_pattern[tag] = {
+                "em": sum(em_values) / len(em_values),
+                "f1": sum(f1_values) / len(f1_values),
+                "n": len(tag_predictions)
+            }
+    
+    return {
+        "em": result["em"],
+        "f1": result["f1"],
+        "n": result["n"],
+        "per_pattern": per_pattern,
+        "predictions": predictions
+    }
 
 
 def main() -> None:

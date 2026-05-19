@@ -1,0 +1,33 @@
+qid,question,context_excerpt,gold_answer,predicted_answer,em,f1,pattern_tag
+ADV_001,Who replaced the departing CEO?,Apple announced that Tim Cook the operations chief would replace Steve Jobs. Coo,Tim Cook,Tim Cook,1,1.0,multi-person
+ADV_002,Which executive left the company?,Goldman Sachs confirmed that Lloyd Blankfein was stepping down. His successor Da,Lloyd Blankfein,David Solomon,0,0.0,multi-person
+ADV_003,Who leads the European operations?,Microsoft named Satya Nadella to run Europe while Sundar Pichai continued leadin,Satya Nadella,Sundar Pichai,0,0.0,multi-person
+ADV_004,Which director won the award?,Christopher Nolan and Denis Villeneuve competed for Best Director. Nolan ultimat,Christopher Nolan,Christopher Nolan,1,1.0,multi-person
+ADV_005,Who was the witness in the case?,The trial heard testimony from both Maria Garcia and James Chen. Garcia account ,Maria Garcia,Maria Garcia and James Chen,0,0.5714285714285715,multi-person
+ADV_006,Which company sponsored the event?,Google and Facebook each sponsored major tech conferences. Google conference how,Google,Facebook,0,0.0,multi-organization
+ADV_007,What bank approved the loan?,JPMorgan Chase and Bank of America both reviewed the application. Chase ultimate,JPMorgan Chase,Bank of America,0,0.0,multi-organization
+ADV_008,Which airline delayed flights?,United Airlines and American Airlines both experienced delays yesterday. United ,United Airlines,American Airlines,0,0.5,multi-organization
+ADV_009,What university completed the study?,Harvard and Stanford conducted competing research on climate change. Harvard stu,Harvard,Stanford,0,0.0,multi-university
+ADV_010,Which media outlet broke the story?,The Washington Post and The New York Times both covered the scandal. The Post in,The Washington Post,The Washington Post and The New York Times,0,0.5,multi-media
+ADV_011,What city hosted the summit?,Paris and Geneva each hosted diplomatic summits last month. Paris hosted the eco,Paris,Geneva,0,0.0,multi-location
+ADV_012,Where was the accident?,The accident occurred in California near Los Angeles and San Diego. The collisio,Los Angeles,California near Los Angeles and San Diego,0,0.4444444444444445,multi-location
+ADV_013,Which country signed the treaty?,France and Germany negotiated a trade agreement. Germany parliament approved the,Germany,France,0,0.0,multi-location
+ADV_014,What is the primary ingredient?,The recipe calls for both flour and sugar as base ingredients. Flour comprises t,flour,flour and sugar,0,0.5,multi-ingredient
+ADV_015,What treatment did the patient receive?,The hospital offered both medication and surgery for the condition. The patient ,surgery,surgery,1,1.0,multi-treatment
+ADV_016,Who is the main character?,The film features both Jack and Sarah as leads. Jack journey from despair to red,Jack,Sarah,0,0.0,control
+ADV_017,Which team won the championship?,The final was contested between Manchester United and Liverpool. Manchester Unit,Manchester United,Manchester United,1,1.0,control
+ADV_018,What did the scientist discover?,Dr. Elena Volkov reported finding a new species of bacteria. Her discovery was c,a new species of bacteria,a new species of bacteria,1,1.0,control
+ADV_019,Who founded the company?,Steve Jobs and Steve Wozniak started Apple in 1976. Jobs served as the visionary,Steve Jobs,Steve Jobs and Steve Wozniak,0,0.5714285714285715,control
+ADV_020,Where did the battle occur?,The Battle of Waterloo took place in Belgium near the town of Waterloo. This dec,Waterloo,Belgium,0,0.0,control
+ADV_021,Which technology did they invent?,Curie and Sklodowska developed the theory of radioactivity. Their work on radioa,radioactivity,radioactivity,1,1.0,control
+ADV_022,Who authored the bestseller?,J.K. Rowling wrote Harry Potter the bestselling series of all time. Harry Potter,J.K. Rowling,J.K. Rowling,1,1.0,control
+ADV_023,What is the main export?,Brazil economy depends on coffee and soybeans. Coffee production remains the nat,coffee,Coffee production,0,0.6666666666666666,control
+ADV_024,Who leads the department?,Dr. Johnson and Dr. Martinez both work in oncology. Dr. Johnson serves as the de,Dr. Johnson,Dr. Johnson and Dr. Martinez,0,0.5714285714285715,control
+ADV_025,Which product was recalled?,Tesla recalled both the Model S and Model 3 for battery issues. The Model 3 reca,Model 3,Model S and Model 3,0,0.5714285714285715,multi-product
+ADV_026,What material was used?,The bridge was built from concrete and steel as structural materials. Steel rein,steel,Steel,1,1.0,multi-material
+ADV_027,Who negotiated the deal?,Tom Cruise and Brad Pitt both met the studio executives. Cruise negotiated the c,Tom Cruise,Tom Cruise,1,1.0,multi-person
+ADV_028,What did the report recommend?,The committee suggested both remote work and open offices as solutions. Their re,remote work,remote work for tech teams,0,0.5714285714285715,multi-policy
+ADV_029,Which museum displayed the artifact?,The Louvre and the Met both sought the ancient statue. The Louvre eventually sec,The Louvre,The Louvre,1,1.0,multi-museum
+ADV_030,Who was promoted?,Emma Wilson and Thomas Gray both interviewed for promotion. Wilson was ultimatel,Emma Wilson,Thomas Gray,0,0.0,multi-person
+ADV_031,What caused the problem?,The software failed due to both a code bug and server overload. The underlying b,code bug,code bug and server overload,0,0.5714285714285715,multi-cause
+ADV_032,Which event occurred first?,The earthquake happened before the tsunami warning. Scientists reported the eart,the earthquake,tsunami warning,0,0.0,multi-event
