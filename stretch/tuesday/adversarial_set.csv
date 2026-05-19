@@ -1,4 +1,33 @@
 qid,question,context,gold_answer,pattern_tag
-EX_01,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT_THAT_CONTAINS_THE_GOLD_ANSWER_AS_A_LITERAL_SUBSTRING,REPLACE_WITH_GOLD,your-pattern-tag
-EX_02,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT,REPLACE_WITH_GOLD,your-pattern-tag
-EX_03,REPLACE_WITH_A_CONTROL_QUESTION_THAT_THE_MODEL_SHOULD_GET_RIGHT,REPLACE_WITH_AN_EASY_VERSION_OF_THE_PATTERN,REPLACE_WITH_GOLD,control
+ADV_001,Who replaced the departing CEO?,"Apple announced that Tim Cook the operations chief would replace Steve Jobs. Cook had been with Apple for over a decade.",Tim Cook,multi-person
+ADV_002,Which executive left the company?,"Goldman Sachs confirmed that Lloyd Blankfein was stepping down. His successor David Solomon was named immediately.",Lloyd Blankfein,multi-person
+ADV_003,Who leads the European operations?,"Microsoft named Satya Nadella to run Europe while Sundar Pichai continued leading Asia-Pacific. Nadella appointment came after strong sales growth.",Satya Nadella,multi-person
+ADV_004,Which director won the award?,"Christopher Nolan and Denis Villeneuve competed for Best Director. Nolan ultimately took the award for his vision and technical mastery.",Christopher Nolan,multi-person
+ADV_005,Who was the witness in the case?,"The trial heard testimony from both Maria Garcia and James Chen. Garcia account proved decisive in the verdict.",Maria Garcia,multi-person
+ADV_006,Which company sponsored the event?,"Google and Facebook each sponsored major tech conferences. Google conference however attracted more attendees than Facebook rival event.",Google,multi-organization
+ADV_007,What bank approved the loan?,"JPMorgan Chase and Bank of America both reviewed the application. Chase ultimately approved a loan.",JPMorgan Chase,multi-organization
+ADV_008,Which airline delayed flights?,"United Airlines and American Airlines both experienced delays yesterday. United delays lasted eight hours due to weather in Chicago.",United Airlines,multi-organization
+ADV_009,What university completed the study?,"Harvard and Stanford conducted competing research on climate change. Harvard study was published in Nature with significant findings.",Harvard,multi-university
+ADV_010,Which media outlet broke the story?,"The Washington Post and The New York Times both covered the scandal. The Post investigation revealed crucial documents.",The Washington Post,multi-media
+ADV_011,What city hosted the summit?,"Paris and Geneva each hosted diplomatic summits last month. Paris hosted the economic forum which drew international leaders.",Paris,multi-location
+ADV_012,Where was the accident?,"The accident occurred in California near Los Angeles and San Diego. The collision happened on a highway outside Los Angeles.",Los Angeles,multi-location
+ADV_013,Which country signed the treaty?,"France and Germany negotiated a trade agreement. Germany parliament approved the treaty after intense debate.",Germany,multi-location
+ADV_014,What is the primary ingredient?,"The recipe calls for both flour and sugar as base ingredients. Flour comprises the bulk of the cake mixture.",flour,multi-ingredient
+ADV_015,What treatment did the patient receive?,"The hospital offered both medication and surgery for the condition. The patient opted for surgery as the most direct solution.",surgery,multi-treatment
+ADV_016,Who is the main character?,"The film features both Jack and Sarah as leads. Jack journey from despair to redemption drives the central plot.",Jack,control
+ADV_017,Which team won the championship?,"The final was contested between Manchester United and Liverpool. Manchester United scored three goals to secure victory.",Manchester United,control
+ADV_018,What did the scientist discover?,"Dr. Elena Volkov reported finding a new species of bacteria. Her discovery was confirmed by independent laboratories.",a new species of bacteria,control
+ADV_019,Who founded the company?,"Steve Jobs and Steve Wozniak started Apple in 1976. Jobs served as the visionary leader throughout Apple growth.",Steve Jobs,control
+ADV_020,Where did the battle occur?,"The Battle of Waterloo took place in Belgium near the town of Waterloo. This decisive battle ended Napoleon reign.",Waterloo,control
+ADV_021,Which technology did they invent?,"Curie and Sklodowska developed the theory of radioactivity. Their work on radioactivity transformed modern physics.",radioactivity,control
+ADV_022,Who authored the bestseller?,"J.K. Rowling wrote Harry Potter the bestselling series of all time. Harry Potter became a global phenomenon.",J.K. Rowling,control
+ADV_023,What is the main export?,"Brazil economy depends on coffee and soybeans. Coffee production remains the nation signature export.",coffee,control
+ADV_024,Who leads the department?,"Dr. Johnson and Dr. Martinez both work in oncology. Dr. Johnson serves as the department head after 15 years.",Dr. Johnson,control
+ADV_025,Which product was recalled?,"Tesla recalled both the Model S and Model 3 for battery issues. The Model 3 recall affected 350000 vehicles globally.",Model 3,multi-product
+ADV_026,What material was used?,"The bridge was built from concrete and steel as structural materials. Steel reinforced the concrete structure throughout.",steel,multi-material
+ADV_027,Who negotiated the deal?,"Tom Cruise and Brad Pitt both met the studio executives. Cruise negotiated the contract for his action film.",Tom Cruise,multi-person
+ADV_028,What did the report recommend?,"The committee suggested both remote work and open offices as solutions. Their recommendation favored remote work for tech teams.",remote work,multi-policy
+ADV_029,Which museum displayed the artifact?,"The Louvre and the Met both sought the ancient statue. The Louvre eventually secured the artifact for its Egyptian wing.",The Louvre,multi-museum
+ADV_030,Who was promoted?,"Emma Wilson and Thomas Gray both interviewed for promotion. Wilson was ultimately promoted to Vice President.",Emma Wilson,multi-person
+ADV_031,What caused the problem?,"The software failed due to both a code bug and server overload. The underlying bug was the root cause of the outage.",code bug,multi-cause
+ADV_032,Which event occurred first?,"The earthquake happened before the tsunami warning. Scientists reported the earthquake near the coast.",the earthquake,multi-event
